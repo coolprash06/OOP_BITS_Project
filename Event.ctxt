@@ -1,0 +1,27 @@
+#BlueJ class context
+comment0.target=Event
+comment1.params=eventId\ name\ clubName\ organiserId\ date\ time\ venue\ expectedAttendees
+comment1.target=Event(java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ int)
+comment10.params=
+comment10.target=CateringStatus\ getStatus()
+comment11.params=status
+comment11.target=void\ setStatus(CateringStatus)
+comment12.params=
+comment12.target=java.lang.String\ toString()
+comment2.params=
+comment2.target=java.lang.String\ getEventId()
+comment3.params=
+comment3.target=java.lang.String\ getName()
+comment4.params=
+comment4.target=java.lang.String\ getClubName()
+comment5.params=
+comment5.target=java.lang.String\ getOrganiserId()
+comment6.params=
+comment6.target=java.lang.String\ getDate()
+comment7.params=
+comment7.target=java.lang.String\ getTime()
+comment8.params=
+comment8.target=java.lang.String\ getVenue()
+comment9.params=
+comment9.target=int\ getExpectedAttendees()
+numComments=13

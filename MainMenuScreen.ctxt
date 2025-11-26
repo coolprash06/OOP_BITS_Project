@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=MainMenuScreen
+comment0.text=\r\n\ Main\ menu\ for\ Campus\ Caf\u00E9\ system.\r\n\ Buttons\:\r\n\ \ -\ Continue\ as\ Student\ (Demo)\r\n\ \ -\ Admin\ Login\r\n\ \ -\ Exit\r\n
+comment1.params=
+comment1.target=MainMenuScreen()
+comment2.params=
+comment2.target=void\ buildUI()
+numComments=3

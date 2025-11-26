@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=CateringRequestScreen
+comment0.text=\r\n\ Screen\ for\ club\ reps\ /\ students\ to\ submit\ event\ catering\ requests.\r\n\ Saves\ each\ request\ into\ catering.txt\ in\ the\ project\ folder.\r\n
+comment1.params=
+comment1.target=CateringRequestScreen()
+comment2.params=
+comment2.target=void\ buildGui()
+comment3.params=e
+comment3.target=void\ actionPerformed(java.awt.event.ActionEvent)
+comment4.params=e
+comment4.target=void\ actionPerformed(java.awt.event.ActionEvent)
+comment5.params=e
+comment5.target=void\ actionPerformed(java.awt.event.ActionEvent)
+comment6.params=e
+comment6.target=void\ actionPerformed(java.awt.event.ActionEvent)
+comment7.params=
+comment7.target=void\ handleAddItem()
+comment8.params=
+comment8.target=void\ refreshItemsArea()
+comment9.params=
+comment9.target=void\ handleSubmit()
+numComments=10

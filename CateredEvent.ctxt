@@ -1,0 +1,23 @@
+#BlueJ class context
+comment0.target=CateredEvent
+comment1.params=eventId\ name\ clubName\ organiserId\ date\ time\ venue\ expectedAttendees
+comment1.target=CateredEvent(java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ int)
+comment10.params=
+comment10.target=java.lang.String\ toString()
+comment2.params=
+comment2.target=java.util.List\ getCateringItems()
+comment3.params=item\ quantity
+comment3.target=void\ addCateringItem(MenuItem,\ int)
+comment4.params=item\ newQuantity
+comment4.target=void\ updateItemQuantity(MenuItem,\ int)
+comment5.params=
+comment5.target=void\ clearCateringItems()
+comment6.params=
+comment6.target=double\ calculateBillAmount()
+comment7.params=
+comment7.target=java.lang.String\ getBillDescription()
+comment8.params=
+comment8.target=double\ getAmountToPay()
+comment9.params=
+comment9.target=java.lang.String\ getPayerId()
+numComments=11

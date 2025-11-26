@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=PremiumPlan
+comment1.params=
+comment1.target=PremiumPlan()
+comment2.params=daysOnLeave
+comment2.target=double\ calculateMonthlyBill(int)
+numComments=3

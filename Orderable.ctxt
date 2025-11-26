@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Orderable
+comment1.params=
+comment1.target=java.lang.String\ getItemName()
+comment1.text=\r\n\ Name\ of\ the\ item\ that\ can\ be\ ordered.\r\n
+comment2.params=
+comment2.target=double\ getUnitPrice()
+comment2.text=\r\n\ Price\ of\ one\ unit\ of\ this\ item.\r\n
+numComments=3

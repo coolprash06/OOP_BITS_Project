@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=CateringItem
+comment1.params=menuItem\ quantity
+comment1.target=CateringItem(MenuItem,\ int)
+comment2.params=
+comment2.target=MenuItem\ getMenuItem()
+comment3.params=
+comment3.target=int\ getQuantity()
+comment4.params=quantity
+comment4.target=void\ setQuantity(int)
+comment5.params=
+comment5.target=double\ getSubTotal()
+comment6.params=
+comment6.target=java.lang.String\ toString()
+numComments=7

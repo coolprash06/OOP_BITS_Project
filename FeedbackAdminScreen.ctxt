@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=FeedbackAdminScreen
+comment0.text=\r\n\ FeedbackAdminScreen\r\n\ -------------------\r\n\ Admin\ view\ for\ feedback.txt\r\n\ -\ Left\:\ list\ of\ feedback\ entries\r\n\ -\ Right\:\ full\ details\ of\ selected\ entry\r\n
+comment1.params=
+comment1.target=FeedbackAdminScreen()
+comment2.params=
+comment2.target=void\ initComponents()
+comment3.params=
+comment3.target=void\ loadFeedbackFromFile()
+comment3.text=\r\n\ Reads\ feedback.txt\ and\ fills\ feedbackData\ +\ listModel.\r\n\ Format\ expected\ (6\ fields,\ '|'\ separated)\:\r\n\ \ \ id\ |\ studentId\ |\ category\ |\ rating\ |\ comments\ |\ timestamp\r\n\ Older\ lines\ with\ fewer\ fields\ are\ handled\ safely.\r\n\ "-1"\ or\ empty\ values\ are\ treated\ as\ "no\ data".\r\n
+comment4.params=
+comment4.target=void\ showSelectedFeedback()
+comment4.text=\r\n\ Shows\ details\ of\ currently\ selected\ feedback\ entry\ in\ the\ right\ text\ area.\r\n\ Handles\ "-1"\ and\ empty\ values\ as\ "no\ data".\r\n
+numComments=5

@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=Student
+comment1.params=userId\ name\ email\ hostelStatus
+comment1.target=Student(java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String)
+comment2.params=
+comment2.target=java.lang.String\ getHostelStatus()
+comment3.params=hostelStatus
+comment3.target=void\ setHostelStatus(java.lang.String)
+comment4.params=
+comment4.target=java.lang.String\ getUserType()
+numComments=5

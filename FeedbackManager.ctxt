@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=FeedbackManager
+comment1.params=
+comment1.target=FeedbackManager()
+comment2.params=feedback
+comment2.target=void\ addFeedback(Feedback)
+comment3.params=
+comment3.target=java.util.List\ getAllFeedback()
+comment4.params=category
+comment4.target=java.util.List\ getFeedbackByCategory(FeedbackCategory)
+comment5.params=minRating
+comment5.target=java.util.List\ getFeedbackWithMinRating(int)
+comment6.params=fileName
+comment6.target=void\ saveToFile(java.lang.String)
+comment6.text=\r\n\ Saves\ all\ feedback\ entries\ to\ a\ text\ file.\r\n\ Each\ feedback\ is\ one\ line\ using\ Feedback.toFileString().\r\n
+comment7.params=fileName\ threshold
+comment7.target=void\ exportLowRatingReport(java.lang.String,\ int)
+comment7.text=\r\n\ Exports\ a\ simple\ report\ (for\ Admin)\ with\ only\ low-rated\ feedback.\r\n
+numComments=8

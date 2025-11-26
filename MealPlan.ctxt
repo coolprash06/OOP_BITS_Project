@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=MealPlan
+comment1.params=planName\ monthlyCost\ description
+comment1.target=MealPlan(java.lang.String,\ double,\ java.lang.String)
+comment2.params=
+comment2.target=java.lang.String\ getPlanName()
+comment3.params=planName
+comment3.target=void\ setPlanName(java.lang.String)
+comment4.params=
+comment4.target=double\ getMonthlyCost()
+comment5.params=monthlyCost
+comment5.target=void\ setMonthlyCost(double)
+comment6.params=
+comment6.target=java.lang.String\ getDescription()
+comment7.params=description
+comment7.target=void\ setDescription(java.lang.String)
+comment8.params=daysOnLeave
+comment8.target=double\ calculateMonthlyBill(int)
+comment9.params=
+comment9.target=java.lang.String\ toString()
+numComments=10

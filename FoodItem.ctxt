@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=FoodItem
+comment1.params=itemId\ name\ price\ category\ vegetarian\ spicy
+comment1.target=FoodItem(int,\ java.lang.String,\ double,\ java.lang.String,\ boolean,\ boolean)
+comment2.params=
+comment2.target=boolean\ isVegetarian()
+comment3.params=vegetarian
+comment3.target=void\ setVegetarian(boolean)
+comment4.params=
+comment4.target=boolean\ isSpicy()
+comment5.params=spicy
+comment5.target=void\ setSpicy(boolean)
+comment6.params=
+comment6.target=java.lang.String\ toString()
+numComments=7

@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=PaymentMethod
+comment1.params=payable
+comment1.target=void\ pay(Payable)
+comment1.text=\r\n\ Perform\ payment\ for\ any\ Payable\ entity.\r\n
+numComments=2

@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=WalletPayment
+comment1.params=wallet
+comment1.target=WalletPayment(Wallet)
+comment2.params=
+comment2.target=Wallet\ getWallet()
+comment3.params=wallet
+comment3.target=void\ setWallet(Wallet)
+comment4.params=payable
+comment4.target=void\ pay(Payable)
+numComments=5

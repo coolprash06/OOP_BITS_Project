@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Payable
+comment1.params=
+comment1.target=double\ getAmountToPay()
+comment1.text=\r\n\ Returns\ the\ total\ amount\ that\ must\ be\ paid\r\n\ for\ this\ entity\ (order,\ mess\ bill,\ event\ bill,\ etc.).\r\n
+comment2.params=
+comment2.target=java.lang.String\ getPayerId()
+comment2.text=\r\n\ Returns\ an\ ID\ of\ the\ person\ or\ club\ that\ is\ paying.\r\n\ For\ example\:\ studentId,\ clubId,\ etc.\r\n
+numComments=3

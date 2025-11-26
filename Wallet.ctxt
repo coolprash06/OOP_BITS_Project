@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=Wallet
+comment1.params=ownerId
+comment1.target=Wallet(java.lang.String)
+comment2.params=
+comment2.target=java.lang.String\ getOwnerId()
+comment3.params=
+comment3.target=double\ getBalance()
+comment4.params=
+comment4.target=java.util.List\ getTransactions()
+comment5.params=amount\ description
+comment5.target=void\ credit(double,\ java.lang.String)
+comment6.params=amount\ description
+comment6.target=void\ debit(double,\ java.lang.String)
+comment7.params=
+comment7.target=java.lang.String\ generateTransactionId()
+comment8.params=
+comment8.target=java.lang.String\ toString()
+numComments=9

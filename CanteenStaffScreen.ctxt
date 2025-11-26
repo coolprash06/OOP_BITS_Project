@@ -1,0 +1,24 @@
+#BlueJ class context
+comment0.target=CanteenStaffScreen
+comment0.text=\r\n\ Staff\ view\ for\ canteen\ orders\ (queue\ management).\r\n\ Reads\ orders\ from\ orders.txt\ and\ statuses\ from\ order_status.txt.\r\n
+comment1.params=
+comment1.target=CanteenStaffScreen()
+comment10.params=newStatus
+comment10.target=void\ updateSelectedOrderStatus(java.lang.String)
+comment2.params=
+comment2.target=void\ initComponents()
+comment3.params=
+comment3.target=void\ loadStatusMap()
+comment4.params=
+comment4.target=void\ saveStatusMap()
+comment5.params=
+comment5.target=void\ loadOrdersFromFile()
+comment6.params=
+comment6.target=void\ applyFilterAndRefreshList()
+comment7.params=rec
+comment7.target=java.lang.String\ buildListLine(CanteenStaffScreen.OrderRecord)
+comment8.params=
+comment8.target=void\ updateSummaryLabel()
+comment9.params=
+comment9.target=void\ showSelectedOrderDetails()
+numComments=11

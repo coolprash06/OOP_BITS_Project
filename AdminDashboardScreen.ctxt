@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=AdminDashboardScreen
+comment0.text=\r\n\ AdminDashboardScreen\r\n\ --------------------\r\n\ From\ here\ Admin\ can\:\r\n\ \ -\ View\ Canteen\ Orders\ /\ Queue\ \ \ (CanteenStaffScreen)\r\n\ \ -\ Manage\ Catering\ Requests\ \ \ \ \ \ (CateringAdminScreen)\r\n\ \ -\ View\ Feedback\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (FeedbackAdminScreen)\r\n
+comment1.params=
+comment1.target=AdminDashboardScreen()
+comment2.params=
+comment2.target=void\ initComponents()
+numComments=3
